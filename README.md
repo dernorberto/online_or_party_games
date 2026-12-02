@@ -116,6 +116,10 @@ Any contributions are welcome.
 * **Connect-4**, https://kenrick95.github.io/c4/, :star::star::star::star::star:, :heavy_plus_sign:it just works
 * **ZigZag like endless arcade game**, https://eugenyn.itch.io/amazing-track, :star::star::star:, :heavy_plus_sign:very simple arcade
 * **Space shooter kbd+mouse**, http://js13kgames.com/games/radius-raid/index.html, TODO
+* **WARSHIP WORKSHOP** - 3D warship builder & space auto battler (289 parts, 30 hulls, 1000-place ladder), [https://antgames.ai/play/warship-workshop/](https://antgames.ai/play/warship-workshop/), TODO, :heavy_plus_sign:Free in browser, no sign-up or download, :heavy_minus_sign:Ads
+* **BRIDGE STRESS TEST** - Bridge-building physics simulation with timber, rope, iron & steel (60 levels on 5 railway lines, slow-motion break replays), [https://antgames.ai/play/bridge-stress-test/](https://antgames.ai/play/bridge-stress-test/), TODO, :heavy_plus_sign:Free in browser, no sign-up or download, :heavy_minus_sign:Ads
+* **SCARECROW SMASHER** - Move-only arena brawler with a swinging chained iron ball (8 waves + Scarecrow King, 26 cards, 10 nights), [https://antgames.ai/play/scarecrow-smasher/](https://antgames.ai/play/scarecrow-smasher/), TODO, :heavy_plus_sign:Free in browser, instant play, no sign-up, :heavy_minus_sign:Ads
+* **STAR AGAINST THE DARK** - Space survivor-like roguelite with orbiting worlds & alignment beams (5 epochs, 5 bosses, daily run & endless mode), [https://antgames.ai/play/star-against-the-dark/](https://antgames.ai/play/star-against-the-dark/), TODO, :heavy_plus_sign:Free in browser, no sign-up or download, :heavy_minus_sign:Ads
 
 ### OTHER PROJECTS/PRODUCTS
 
