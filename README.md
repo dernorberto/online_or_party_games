@@ -23,6 +23,8 @@ Any contributions are welcome.
 * **Would You Rather...**, https://wouldyou.app/, :star::star::star:, :heavy_plus_sign:Party ready
 * **Imposter Game**, [https://impostergame.net/](https://impostergame.net/), TODO, :heavy_plus_sign:Browser-based, no download, local or private online rooms
 
+* **HiddenO**, [https://www.hiddeno.com/en](https://www.hiddeno.com/en), TODO, :heavy_plus_sign:Browser party game for 3-12, private rooms, no account for basic play, English and Korean
+
 ### MULTIPLAYER WEB
 
 * **Jigsaw Puzzles**, [https://jigsawpuzzles.io/](https://jigsawpuzzles.io/)  , :star::star::star::star:, :heavy_plus_sign: Complete a puzzle with your friends, it's relaxing and satisfying
