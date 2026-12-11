@@ -22,6 +22,7 @@ Any contributions are welcome.
 * **Never Have I Ever**, https://psycatgames.com/app/never-have-i-ever/, :star::star::star:, :heavy_plus_sign:It's a drinking game, :heavy_minus_sign:Just a question generator
 * **Would You Rather...**, https://wouldyou.app/, :star::star::star:, :heavy_plus_sign:Party ready
 * **Imposter Game**, [https://impostergame.net/](https://impostergame.net/), TODO, :heavy_plus_sign:Browser-based, no download, local or private online rooms
+* **GIF Mania - answer each question with a GIF, then vote**, [https://gifmania.app/](https://gifmania.app/), TODO, :heavy_plus_sign:Browser-based, free, players join with a PIN and need no account, 6 languages, :heavy_minus_sign:needs at least 3 players, the host needs an account
 
 ### MULTIPLAYER WEB
 
