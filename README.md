@@ -27,7 +27,7 @@ Any contributions are welcome.
 ### MULTIPLAYER WEB
 
 * **Jigsaw Puzzles**, [https://jigsawpuzzles.io/](https://jigsawpuzzles.io/)  , :star::star::star::star:, :heavy_plus_sign: Complete a puzzle with your friends, it's relaxing and satisfying
-* **WorldGuessr**, [WorldGuessr](https://www.worldguessr.com/), TODO, Guess where in the world you've been dropped on Google maps;
+* **WorldGuessr**, [WorldGuessr](https://www.worldguessr.com/), :star::star::star::star::star:, Guess where in the world you've been dropped on Google maps:heavy_plus_sign:No account needed, very easy to start, excellent for just chatting with your friends while trying to discover where you are;
 * **Gartic Phone**, [Garthic Phone](https://garticphone.com/), :star::star::star::star:, :heavy_plus_sign: Drawing things with/against your friends based on things you/they write;
 * **Another guess the drawing**, https://gartic.io/, star::star::star::star:
 * **Anagrams battle**, [Anagram Thief!](https://github.com/iceboundflame/anagramthief), :star::star::star::star:, :heavy_plus_sign: Easy to use, Puts your english vocabulary to the test;
