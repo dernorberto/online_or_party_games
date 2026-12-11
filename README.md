@@ -36,7 +36,7 @@ Any contributions are welcome.
 * **Codenames**, [https://codenames.game/](https://codenames.game/), TODO
 * **Horsepaste**, [https://horsepaste.com/](https://horsepaste.com/), TODO
 * **Tetris**, [https://jstris.jezevec10.com/](https://jstris.jezevec10.com/), :star::star::star::star::star:, :heavy_plus_sign: no need to create accounts
-* **Azala's Picture Cards, Cards against...**, [https://azala.info](https://picturesagainsthumanity.com/static/index.html), TODO
+* **Pictures Against Humanity (PAH)**, [picturesagainsthumanity.com](https://picturesagainsthumanity.com), TODO
 * **Trivia Generator**, [https://www.randomtriviagenerator.com/](https://www.randomtriviagenerator.com/), , :star::star::star:, :heavy_minus_sign:not able to share questions
 * **Quizzes**, [https://social.quizwitz.com](https://social.quizwitz.com),  :star::star::star:, :heavy_plus_sign: only organizer needs account, :heavy_minus_sign: quizzes done by people,
 * **Sketchful.io**, [sketchful.io](sketchful.io), TODO
