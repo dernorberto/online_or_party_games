@@ -38,34 +38,31 @@ Any contributions are welcome.
 * **Tetris**, [https://jstris.jezevec10.com/](https://jstris.jezevec10.com/), :star::star::star::star::star:, :heavy_plus_sign: no need to create accounts
 * **Pictures Against Humanity (PAH)**, [picturesagainsthumanity.com](https://picturesagainsthumanity.com), TODO
 * **Trivia Generator**, [https://www.randomtriviagenerator.com/](https://www.randomtriviagenerator.com/), , :star::star::star:, :heavy_minus_sign:not able to share questions
-* **Quizzes**, [https://social.quizwitz.com](https://social.quizwitz.com),  :star::star::star:, :heavy_plus_sign: only organizer needs account, :heavy_minus_sign: quizzes done by people,
+* **Quiz Witz**, [quizwitz.com](https://www.quizwitz.com/), TODO
 * **Sketchful.io**, [sketchful.io](sketchful.io), TODO
-* **Pictionary**, https://skribbl.io/,  TODO
+* **Pictionary**, [skribbl.io](https://skribbl.io),  TODO
 * **Charades generator**, [http://www.getcharadesideas.com/](http://www.getcharadesideas.com/), MEH!
-* **Settlers of Catan**, [http://www.catanuniverse.com/en](http://www.catanuniverse.com/en), TODO 
-* **Settlers of Catan clone**, https://colonist.io/, TODO
+* **Settlers of Catan**, [catanuniverse.com](http://catanuniverse.com), TODO 
+* **Settlers of Catan clone**, [colonist.io](https://colonist.io), TODO
 * **Geography**, [https://posio.abrenaut.com/](https://posio.abrenaut.com/) ([github.com](https://github.com/abrenaut/posio)), TODO
 * **Internet Scrabble Club**, [https://www.isc.ro/](https://www.isc.ro/), TODO
-* **Psych-alike**, [https://github.com/MuditJ/Trivia-Game](https://github.com/MuditJ/Trivia-Game), MEH...
-* **Free Civilization Web**, [https://github.com/freeciv/freeciv-web](https://github.com/freeciv/freeciv-web), TODO
-* **First-person voxel team shooter**   , http://warbrokers.io/signin.php   ,  TODO
-* **Dungeon battles**, http://iogames.space/treasurearena-com , TODO
-* **Hack'n Slash**   , https://wilds.io/#, TODO 
-* **Iso shooter**, https://squadd.io/ ,  TODO
-* **MMO Strategy**   , https://www.tribalwars.co.uk/,  TODO 
-* **Cells Multiplayer** , https://agar.io/, TODO
-* **Snake but AWESOME**, https://powerline.io/   , :star::star::star::star::star:   , :heavy_plus_sign:competitive
-* **physics-based 1-1 push-soccer**, https://www.pongis.com/, TODO 
-* **physics-based Teams push-Soccer**, https://nitroclash.io/, TODO
+* **Psych-alike**, [github.com/MuditJ/Trivia-Game](https://github.com/MuditJ/Trivia-Game), MEH...
+* **Free Civilization Web**, [github.com/freeciv/freeciv-web](https://github.com/freeciv/freeciv-web), TODO
+* **First-person voxel team shooter**, http://warbrokers.io/signin.php   ,  TODO
+* **Dungeon battles**, [www.treasurearena.com](https://www.treasurearena.com/) [iogames.space/treasurearena-com](http://iogames.space/treasurearena-com) , TODO
+* **Iso shooter**, [squaddio](https://www.pacogames.com/multiplayer/squaddio),  TODO
+* **MMO Strategy**, [tribalwars.co.uk](https://www.tribalwars.co.uk/),  TODO 
+* **Cells Multiplayer**, [agar.io](https://agar.io/), TODO
+* **Snake but AWESOME**, [powerline.io](https://powerline.io), :star::star::star::star::star: , :heavy_plus_sign:competitive
+* **physics-based 1-1 push-soccer**, [pongis.com](https://www.pongis.com/), TODO 
+* **physics-based Teams push-Soccer**, [nitroclash.io](https://nitroclash.io/), TODO
 * **physics-based Teams push-soccer**, www.haxball.com, TODO 
-* **Teams grab-and-shoot soccer** , http://socceracy.com, TODO
-* **Pong 1-1 3D**, https://www.cubeslam.com, :star::star::star::star:
-* **dots and boxes**, http://dotsgame.co/, :star::star::star::star:, :heavy_plus_sign:tricky, 1-4 players
-* **Chess**, * https://lichess.org/, TODO
-* **Zombie survival Battle Royale** https://zombsroyale.io/, TODO, :heavy_minus_sign:Ads
-* **Zombie survival**, http://zombs.io, TODO, :heavy_minus_sign:Not sure how to invite friends
+* **dots and boxes**, [dots-and-boxes.org](https://dots-and-boxes.org/), :star::star::star::star:, :heavy_plus_sign:no account needed, 1-2 players
+* **Chess**, [lichess.org](https://lichess.org/), The standard for free online chess
+* **Zombie survival Battle Royale** [zombsroyale.io](https://zombsroyale.io/), TODO
+* **Zombie survival**, [zombs.io](https://zombs.io/), TODO
 * **Classic Minecraft**, https://classic.minecraft.net, , :heavy_plus_sign:You can invite up to 9 friends
-* **Taboo**, https://playtaboo.com/, TODO
+* **Taboo**, [playtaboo.com](https://playtaboo.com/playpage.php), TODO
 
 ### MULTIPLAYER APP
 
