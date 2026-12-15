@@ -63,6 +63,7 @@ Any contributions are welcome.
 * **Zombie survival**, [zombs.io](https://zombs.io/), TODO
 * **Classic Minecraft**, https://classic.minecraft.net, , :heavy_plus_sign:You can invite up to 9 friends
 * **Taboo**, [playtaboo.com](https://playtaboo.com/playpage.php), TODO
+* **Werewolf (4–8 players)**, [English setup guide](https://yuzhang-zhong.github.io/duolingo-werewolf/), :question:, :heavy_plus_sign:Phone browsers and secret voting, :heavy_minus_sign:Chinese interface and a local Node.js host required
 
 ### MULTIPLAYER APP
 
