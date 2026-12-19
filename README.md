@@ -24,6 +24,8 @@ Any contributions are welcome.
 * **Imposter Game**, [https://impostergame.net/](https://impostergame.net/), TODO, :heavy_plus_sign:Browser-based, no download, local or private online rooms
 * **GIF Mania - answer each question with a GIF, then vote**, [https://gifmania.app/](https://gifmania.app/), TODO, :heavy_plus_sign:Browser-based, free, players join with a PIN and need no account, 6 languages, :heavy_minus_sign:needs at least 3 players, the host needs an account
 
+* **HiddenO**, [https://www.hiddeno.com/en](https://www.hiddeno.com/en), TODO, :heavy_plus_sign:Browser party game for 3-12, private rooms, no account for basic play, English and Korean
+
 ### MULTIPLAYER WEB
 
 * **Jigsaw Puzzles**, [https://jigsawpuzzles.io/](https://jigsawpuzzles.io/)  , :star::star::star::star:, :heavy_plus_sign: Complete a puzzle with your friends, it's relaxing and satisfying
