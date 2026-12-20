@@ -63,6 +63,7 @@ Any contributions are welcome.
 * **Zombie survival**, [zombs.io](https://zombs.io/), TODO
 * **Classic Minecraft**, https://classic.minecraft.net, , :heavy_plus_sign:You can invite up to 9 friends
 * **Taboo**, [playtaboo.com](https://playtaboo.com/playpage.php), TODO
+* **PlaySequence (AlignFive)**, [https://playsequence.app/private-rooms](https://playsequence.app/private-rooms), TODO, :heavy_plus_sign:Browser-based Sequence-style card and board game, friends join a private room by code, no download
 
 ### MULTIPLAYER APP
 
