@@ -23,6 +23,7 @@ Any contributions are welcome.
 * **Would You Rather...**, https://wouldyou.app/, :star::star::star:, :heavy_plus_sign:Party ready
 * **Imposter Game**, [https://impostergame.net/](https://impostergame.net/), TODO, :heavy_plus_sign:Browser-based, no download, local or private online rooms
 * **GIF Mania - answer each question with a GIF, then vote**, [https://gifmania.app/](https://gifmania.app/), TODO, :heavy_plus_sign:Browser-based, free, players join with a PIN and need no account, 6 languages, :heavy_minus_sign:needs at least 3 players, the host needs an account
+* **Lantern Table - use four clues to find one of six lanterns**, [https://a88132100.github.io/RowReceipt/lantern-workshop/table/?lang=en](https://a88132100.github.io/RowReceipt/lantern-workshop/table/?lang=en), TODO, :heavy_plus_sign:Free, no account, share one screen or print the cards, :heavy_minus_sign:three fixed rounds, remote groups need a call and screen sharing
 
 ### MULTIPLAYER WEB
 
