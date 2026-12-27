@@ -63,7 +63,8 @@ Any contributions are welcome.
 * **Zombie survival**, [zombs.io](https://zombs.io/), TODO
 * **Classic Minecraft**, https://classic.minecraft.net, , :heavy_plus_sign:You can invite up to 9 friends
 * **Taboo**, [playtaboo.com](https://playtaboo.com/playpage.php), TODO
-
+* **PuzzlePit** [PuzzlePit}(https://puzzlepit.games/)
+  
 ### MULTIPLAYER APP
 
 * **Real-Time-Strategy**, [https://www.openra.net/](https://www.openra.net/), TODO  
