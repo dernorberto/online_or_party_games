@@ -23,6 +23,7 @@ Any contributions are welcome.
 * **Would You Rather...**, https://wouldyou.app/, :star::star::star:, :heavy_plus_sign:Party ready
 * **Imposter Game**, [https://impostergame.net/](https://impostergame.net/), TODO, :heavy_plus_sign:Browser-based, no download, local or private online rooms
 * **GIF Mania - answer each question with a GIF, then vote**, [https://gifmania.app/](https://gifmania.app/), TODO, :heavy_plus_sign:Browser-based, free, players join with a PIN and need no account, 6 languages, :heavy_minus_sign:needs at least 3 players, the host needs an account
+* **Mafia**, [https://mafiagame.party/](https://mafiagame.party/?utm_source=github-partygames), TODO, :heavy_plus_sign:Browser-based, free, everyone on their own phone, no account, no narrator needed, :heavy_minus_sign:needs 7 or 8 players
 
 ### MULTIPLAYER WEB
 
