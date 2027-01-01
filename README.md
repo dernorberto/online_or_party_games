@@ -59,6 +59,7 @@ Any contributions are welcome.
 * **physics-based Teams push-soccer**, www.haxball.com, TODO 
 * **dots and boxes**, [dots-and-boxes.org](https://dots-and-boxes.org/), :star::star::star::star:, :heavy_plus_sign:no account needed, 1-2 players
 * **Chess**, [lichess.org](https://lichess.org/), The standard for free online chess
+* **Splitpush.io, a 2v2 browser MOBA**, [splitpush.io](https://splitpush.io/), TODO, :heavy_plus_sign: Invite a teammate by link or code without signing up, :heavy_minus_sign: Two friends per team, bots fill empty spots
 * **Zombie survival Battle Royale** [zombsroyale.io](https://zombsroyale.io/), TODO
 * **Zombie survival**, [zombs.io](https://zombs.io/), TODO
 * **Classic Minecraft**, https://classic.minecraft.net, , :heavy_plus_sign:You can invite up to 9 friends
